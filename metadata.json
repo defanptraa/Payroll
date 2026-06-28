@@ -1,0 +1,6 @@
+{
+  "name": "Payroll SIFASTER",
+  "description": "Sistem Penggajian Otomatis, Pajak, Tunjangan, Absensi Selfie Lokasi & Live Dashboard Keuangan",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

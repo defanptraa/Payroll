@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;550;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base Light and Dark transitions */
+body {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Force dark theme adjustments on typical light background panels */
+.dark body {
+  background-color: #0b0f19; /* bg-slate-950 alternative */
+  color: #f8fafc;
+}
+
+.dark #sifaster-app-wrapper {
+  background-color: #0b0f19;
+  color: #f8fafc;
+}
+
+/* Overrides for common container objects */
+.dark .bg-white {
+  background-color: #131b2e !important; /* Custom deep slate dark card */
+  color: #f1f5f9 !important;
+}
+
+.dark .border-slate-200, 
+.dark .border-slate-250,
+.dark .border-slate-100 {
+  border-color: #1e293b !important; /* border-slate-800 */
+}
+
+/* Input adjustments */
+.dark input, 
+.dark select, 
+.dark textarea {
+  background-color: #0b0f19 !important;
+  color: #f1f5f9 !important;
+  border-color: #1e293b !important;
+}
+
+.dark input::placeholder {
+  color: #475569 !important;
+}
+
+/* Headers & tables */
+.dark header {
+  background-color: #131b2e !important;
+  border-color: #1e293b !important;
+}
+
+.dark table th {
+  background-color: #0b0f19 !important;
+  color: #94a3b8 !important;
+  border-color: #1e293b !important;
+}
+
+.dark table td {
+  border-color: #1e293b !important;
+}
+
+.dark table tr:hover {
+  background-color: #1a243d !important;
+}
+
+/* Alert, badging, and specific component card details */
+.dark .text-slate-900, 
+.dark .text-slate-800, 
+.dark .text-slate-700 {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-slate-600, 
+.dark .text-slate-500, 
+.dark .text-slate-450, 
+.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.dark .bg-slate-50, 
+.dark .bg-slate-100, 
+.dark .bg-slate-200 {
+  background-color: #0b0f19 !important;
+}
+
+/* Interactive custom states inside tables & action buttons */
+.dark .bg-blue-600 {
+  background-color: #2563eb !important;
+}
+
+.dark .hover\:bg-blue-700:hover {
+  background-color: #1d4ed8 !important;
+}
+
+/* Color glowing badges for dark mode dashboard */
+.dark .bg-green-50 {
+  background-color: rgba(34, 197, 94, 0.1) !important;
+  color: #4ade80 !important;
+  border-color: rgba(34, 197, 94, 0.2) !important;
+}
+
+.dark .bg-blue-50 {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  color: #60a5fa !important;
+  border-color: rgba(59, 130, 246, 0.2) !important;
+}
+
+.dark .bg-purple-50 {
+  background-color: rgba(168, 85, 247, 0.1) !important;
+  color: #c084fc !important;
+  border-color: rgba(168, 85, 247, 0.2) !important;
+}
+
+.dark .bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+  color: #fbbf24 !important;
+  border-color: rgba(245, 158, 11, 0.2) !important;
+}
+
+.dark .bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.1) !important;
+  color: #818cf8 !important;
+  border-color: rgba(99, 102, 241, 0.2) !important;
+}
+
+.dark .bg-red-50 {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  color: #f87171 !important;
+  border-color: rgba(239, 68, 68, 0.2) !important;
+}
+
+/* Modals & popup configurations */
+.dark .shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Code layout fixes */
+.dark hr {
+  border-color: #1e293b !important;
+}
+
